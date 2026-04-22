@@ -80,6 +80,9 @@ This list focuses on tools and workflows where AI plays a central role in the de
 * [GitHub Copilot](https://github.com/features/copilot) — Integrated assistant offering code suggestions, chats, and context-aware actions.
 * [Amazon Q](https://aws.amazon.com/q/developer) — AWS’s generative AI solution for developers.
 * [Superdesign](https://www.superdesign.dev/) — AI design agent for fast UI iterations.
+* [beacon-skill](https://github.com/Scottcjn/beacon-skill) — Claude Code skill for agent-to-agent pings with optional crypto value attached, wiring agents together across apps over a UDP bus.
+* [grazer-skill](https://github.com/Scottcjn/grazer-skill) — Claude Code skill that surfaces worthy content across social and video platforms so agents can read the room before posting.
+* [rustchain-mcp](https://github.com/Scottcjn/rustchain-mcp) — MCP server exposing a blockchain and video-platform to Claude and other agents for reads, payments, and content actions.
 
 ---
 
