@@ -6,7 +6,7 @@
 
 This list focuses on tools and workflows where AI plays a central role in the development process. Instead of traditional coding, this approach emphasizes describing ideas, iterating quickly, and trusting the process—even when you’re not sure where it’s headed.
 
-*You can find a searchable, more detailed list on [AI For Developers](https://aifordevelopers.org)*
+*You can find a related, actively maintained list at [AI For Developers](https://github.com/ai-for-developers/awesome-vibe-coding).*
 
 ## Table of Contents
 
